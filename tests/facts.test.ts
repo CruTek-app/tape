@@ -123,12 +123,12 @@ describe('prices', () => {
   })
 })
 
-test('the face keeps its rings whatever the cache does, and can hold still', () => {
+test('the face keeps its rings whatever the cache does, and never moves', () => {
   for (const source of Object.values(FACE)) {
     for (const color of ['#3A72C4', '#F4F6F5', '#5B9BF0']) {
       expect(source).toContain(`stroke="${color}"`)
     }
-    expect(source).toContain('prefers-reduced-motion:reduce')
+    expect(source).not.toMatch(/animation|@keyframes|<animate/)
   }
   expect(FACE.warm === FACE.cold).toBe(false)
   expect(FACE_TEXT).toBe('(◉)')
