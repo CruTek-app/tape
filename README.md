@@ -2,7 +2,9 @@
 
 # Tape by CruTek
 
-A slim strip above the prompt in Claude Code that shows how full your chat is, how much of your limits you have used, and whether your next message will be cheap or costly.
+A free mod (a kind of plugin) for Claude Code. It adds a slim strip above the prompt that shows how full your context window is, how much of your 5-hour and weekly usage limits you have used, and whether your next message will be cheap or costly.
+
+Website: [crutek.app/tape](https://crutek.app/tape/)
 
 ![Three strips, one above another: green at 38%, yellow at 62% and red at 85%](pictures/strip.png)
 
@@ -17,7 +19,7 @@ A slim strip above the prompt in Claude Code that shows how full your chat is, h
 | Part | What it means |
 | --- | --- |
 | **Chat** | How full the chat is, and its size. `152k` means 152,000 tokens, the small pieces of text Claude counts in. |
-| **5-hour** and **7-day** (`5h`, `7d`) | How much of each usage limit you have **used**. A longer bar means closer to the limit. |
+| **5-hour** and **7-day** (`5h`, `7d`) | How much of each usage limit you have **used**. A longer bar means closer to the limit. The 7-day one is your weekly limit. |
 | **warm 53 min** | Claude still has your chat ready, for 53 more minutes. The next message costs less. |
 | **cold** | That time has run out. The next message costs more, because the whole chat is read in again. |
 | **No reading yet** | There is no number to show. Send a message and it fills in after the reply. |
@@ -122,5 +124,7 @@ The prices are in one table, `hooks/prices.ts`, with the page they came from and
 ## License
 
 [MIT](LICENSE). You can use it, change it and share it. Keep the license with it.
+
+Tape is independent. It is not made by Anthropic, the company that makes Claude Code.
 
 Thanks to Ribbon by Jay E (https://github.com/robonuggets/ribbon), which showed us how handy a strip above the prompt can be.
