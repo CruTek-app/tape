@@ -12,6 +12,22 @@ Website: [crutek.app/tape](https://crutek.app/tape/)
 - **It answers on a tablet.** Type `/tape` for a short answer, or `/tape more` for everything.
 - **You set the colors.** Choose the chat sizes where it turns yellow and red.
 
+## Install
+
+**Easiest:** send this link to your Claude and say "install this":
+
+```
+https://github.com/CruTek-app/tape
+```
+
+**Or** paste this one line in a terminal, then start a new Claude Code chat:
+
+```
+claude plugin install tape --marketplace CruTek-app/tape
+```
+
+Tried with Claude Code 2.1.346. If you already use another mod that draws above the prompt, turn it off first so the two don't stack up. [Other ways to install](#other-ways-to-install) are further down.
+
 ## What the strip says
 
 | Part | What it means |
@@ -27,22 +43,6 @@ The color comes from the size of the chat:
 - **Green:** under 200,000 tokens. Plenty of room.
 - **Yellow:** 200,000 to 300,000. Filling up.
 - **Red:** over 300,000. Time to compact (type `/compact`, and Claude shortens the chat to a summary).
-
-## Install
-
-In a **terminal**, start Claude Code and type:
-
-```
-/plugin install tape --marketplace CruTek-app/tape
-```
-
-1. Type `y` when it asks `Add marketplace?`
-2. Press Enter to install it for yourself in every project.
-3. A screen shows the three color marks. Keep them or change them.
-
-In the **desktop app**, click **+** next to the prompt box, then **Plugins**, then **Add marketplace**. Enter `CruTek-app/tape`, then choose **Add plugin**.
-
-If you already use another mod that draws above the prompt, turn it off first so the two don't stack up.
 
 ## Use it
 
@@ -72,6 +72,20 @@ The colored strip does not show there. With Remote Control, open a chat that is 
 ```
 
 The time after 5-hour and Week is how long until that limit resets. `/tape more` gives every fact.
+
+## Other ways to install
+
+In a **terminal**, start Claude Code and type:
+
+```
+/plugin install tape --marketplace CruTek-app/tape
+```
+
+1. Type `y` when it asks `Add marketplace?`
+2. Press Enter to install it for yourself in every project.
+3. A screen shows the three color marks. Keep them or change them.
+
+In the **desktop app**, click **+** next to the prompt box, then **Plugins**, then **Add marketplace**. Enter `CruTek-app/tape`, then choose **Add plugin**.
 
 ## Change the marks
 
