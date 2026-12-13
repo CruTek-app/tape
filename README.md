@@ -121,7 +121,7 @@ claude plugin marketplace remove crutek
 
 - **Mac:** it has been run on one.
 - **iPad:** the `/tape` text answer works through Remote Control. The colored strip does not show there.
-- **Windows:** its tests pass and it installs on GitHub's Windows test computer. Nobody has used it on a Windows PC, so how it looks there is unknown.
+- **Windows:** it is in use on a Windows laptop, and its tests pass on GitHub's Windows test computer.
 - **Linux:** it has never been run there. It may work, but nobody has tried it.
 
 ## What it reads, and what it sends
