@@ -1,0 +1,13 @@
+{
+  "name": "crutek",
+  "description": "Mods for Claude Code by CruTek.",
+  "owner": { "name": "CruTek" },
+  "plugins": [
+    {
+      "name": "tape",
+      "source": "./",
+      "license": "MIT",
+      "description": "A slim strip above the prompt: how full the chat is, how much of your 5-hour and 7-day limits is used, and whether the prompt cache is warm or cold."
+    }
+  ]
+}

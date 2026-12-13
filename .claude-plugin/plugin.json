@@ -1,0 +1,33 @@
+{
+  "name": "tape",
+  "displayName": "Tape by CruTek",
+  "version": "1.0.2",
+  "author": { "name": "CruTek" },
+  "license": "MIT",
+  "description": "A slim tape above the prompt: how full the chat is, how much of your 5-hour and 7-day limits is used, and whether the prompt cache is warm or cold.",
+  "keywords": ["usage", "context", "prompt cache", "limits"],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "chatFull": {
+      "type": "number",
+      "title": "Chat bar is full at (tokens)",
+      "description": "The chat size that reads 100%. If the model's own window is smaller, the window is used.",
+      "default": 400000,
+      "min": 10000
+    },
+    "redAbove": {
+      "type": "number",
+      "title": "Red above (tokens)",
+      "description": "Time to compact. Above this many tokens the tape turns red.",
+      "default": 300000,
+      "min": 1000
+    },
+    "yellowFrom": {
+      "type": "number",
+      "title": "Yellow from (tokens)",
+      "description": "From this many tokens the tape turns yellow. Below it the tape is green.",
+      "default": 200000,
+      "min": 1000
+    }
+  }
+}
