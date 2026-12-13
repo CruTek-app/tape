@@ -25,8 +25,8 @@ const halo = (mood: Mood) =>
 const draw = (mood: Mood) =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -17 134 134" width="${FACE_SIZE}" height="${FACE_SIZE}">` +
   '<style>' +
-  '.ring{transform-origin:50px 50px;animation:breathe 9.4s ease-in-out infinite}' +
-  '.halo{animation:glow 9.4s ease-in-out infinite}' +
+  '.ring{transform-origin:50px 50px;animation:breathe 9.4s steps(24) infinite}' +
+  '.halo{animation:glow 9.4s steps(24) infinite}' +
   '@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.054)}}' +
   '@keyframes glow{0%,100%{opacity:.8}50%{opacity:1}}' +
   '@media (prefers-reduced-motion:reduce){.ring,.halo{animation:none}}' +
