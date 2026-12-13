@@ -12,8 +12,6 @@ Website: [crutek.app/tape](https://crutek.app/tape/)
 - **It answers on a tablet.** Type `/tape` for a short answer, or `/tape more` for everything.
 - **You set the colors.** Choose the chat sizes where it turns yellow and red.
 
-*The pictures on this page are drawings, not screenshots. Each strip is what Tape really draws, with made-up numbers, in a drawn window.*
-
 ## What the strip says
 
 | Part | What it means |
